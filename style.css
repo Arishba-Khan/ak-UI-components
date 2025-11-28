@@ -7,8 +7,8 @@ body {
 
 header {
     background-color: rgba(255, 255, 255, 0.1); /* Subtle white for glass effect */
-    backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px); /* For Safari support */
+    backdrop-filter: blur(10px);
     color: black; /* Change header text to black for contrast */
     padding: 1rem 0;
     position: sticky; /* Make header sticky to see through effect */
@@ -42,7 +42,7 @@ nav ul li {
 }
 
 nav ul li a {
-    color: white;
+    color: black;
     text-decoration: none;
     font-weight: bold;
 }
