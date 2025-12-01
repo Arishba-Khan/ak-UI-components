@@ -1,17 +1,105 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
 body {
     margin: 0;
     font-family: sans-serif;
-    background-color: white;
-    color: black;
+    background-color: black;
+    color: white;
+    background-image: radial-gradient(at 20% 80%, hsla(0,0%,100%,0.2) 0px, transparent 50%),
+                      radial-gradient(at 80% 20%, hsla(0,0%,100%,0.2) 0px, transparent 50%),
+                      radial-gradient(at 50% 50%, hsla(0,0%,100%,0.15) 0px, transparent 60%);
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    overflow-x: hidden; /* Prevent horizontal scrolling */
 }
 
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IiB3aWR0aD0iMjBweCIgaGVpZ2h0PSIyBXB4IiB2aWV3Qm94PSIwIDAgMjAgMiIgZW5hYmxlLWJhY2tncm91bmQ9Im5ldyAwIDAgMjAgMiIgYmluZzpzaGFwZXJvbmx5PSJldGFnZW1pbmluZSIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+PHJlY3Qgd2lkdGg9IjEiIGhlaWdodD0iMiIvPjxyZWN0IHg9IjMiIHdpZHRoPSIxIiBoZWlnaHQ9IjIiLz48cmVjdCB4PSI1IiB3aWR0aD0iMSIgaGVpZ2h0PSIyIi8+PHJlY3QgeD0iNyIgd2lkdGg9IjEiIGhlaWdodD0iMiIvPjxyZWN0IHg9IjkiIHdpZHRoPSIxIiBoZWlnaHQ9IjIiLz48cmVjdCB4PSIxMSIgd2lkdGg9IjEiIGhlaWdodD0iMiIvPjxyZWN0IHg9IjEzIiB3aWR0aD0iMSIgaGVpZ2h0PSIyIi8+PHJlY3QgeD0iMTUiIHdpZHRoPSIxIiBoZWlnaHQ9IjIiLz48cmVjdCB4PSIxNyIgd2lkdGg9IjEiIGhlaWdodD0iMiIvPjxyZWN0IHg9IjE5IiB3aWR0aD0iMSIgaGVpZ2h0PSIyIi8+PC9zdmc+");
+    background-size: 10px 10px;
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: -1;
+}
+
+body::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(0,0,0,.1) 50%, transparent 50%), linear-gradient(90deg, rgba(0,0,0,.1) 50%, transparent 50%);
+    background-size: 2px 2px;
+    pointer-events: none;
+    z-index: -1;
+    mix-blend-mode: overlay;
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("data:image/svg+xml;base64,PHN2ZyB2ZXJzaW9uPSIxLjEiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHg9IjBweCIgeT0iMHB4IiB3aWR0aD0iMjBweCIgaGVpZ2h0PSIyBXB4IiB2aWV3Qm94PSIwIDAgMjAgMiIgZW5hYmxlLWJhY2tncm91bmQ9Im5ldyAwIDAgMjAgMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSI+PHJlY3Qgd2lkdGg9IjEiIGhlaWdodD0iMiIvPjxyZWN0IHg9IjMiIHdpZHRoPSIxIiBoZWlnaHQ9IjIiLz48cmVjdCB4PSI1IiB3aWR0aD0iMSIgaGVpZ2h0PSIyIi8+PHJlY3QgeD0iNyIgd2lkdGg9IjEiIGhlaWdodD0iMiIvPjxyZWN0IHg9IjkiIHdpZHRoPSIxIiBoZWlnaHQ9IjIiLz48cmVjdCB4PSIxMSIgd2lkdGg9IjEiIGhlaWdodD0iMiIvPjxyZWN0IHg9IjEzIiB3aWR0aD0iMSIgaGVpZ2h0PSIyIi8+PHJlY3QgeD0iMTUiIHdpZHRoPSIxIiBoZWlnaHQ9IjIiLz48cmVjdCB4PSIxNyIgd2lkdGg9IjEiIGhlaWdodD0iMiIvPjxyZWN0IHg9IjE5IiB3aWR0aD0iMSIgaGVpZ2h0PSIyIi8+PC9zdmc+");
+    background-size: 10px 10px;
+    opacity: 0.05;
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* Custom Cursor */
+
+#cursor{
+    height: 20px;
+    width: 20px;
+    background-color: white;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 99;
+    pointer-events: none;
+    transition: all linear 0.1s;
+}
+
+#cursor-blur{
+    height: 500px;
+    width: 500px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 9;
+
+    /* Gradient */
+
+    background: radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.7) 0%,   /* bright center */
+        rgba(255, 255, 255, 0.4) 40%, /* mid glow */
+        rgba(255, 255, 255, 0) 70%     /* transparent edge */
+    );
+
+    filter: blur(60px);
+    pointer-events: none; /*doesn't block clicks */
+    transition: all linear 0.5s;
+}
+
+
+
 header {
-    background-color: rgba(255, 255, 255, 0.1); /* Subtle white for glass effect */
-    -webkit-backdrop-filter: blur(10px); /* For Safari support */
-    backdrop-filter: blur(10px);
-    color: black; /* Change header text to black for contrast */
+    background-color: transparent;
+    color: white; /* Header text to white */
     padding: 1rem 0;
-    position: sticky; /* Make header sticky to see through effect */
+    position: sticky;
     top: 0;
     z-index: 1000;
 }
@@ -20,9 +108,14 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    max-width: 1200px;
+    max-width: 90%; /* Use relative width */
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 1rem 2%; /* Use relative padding, added vertical padding */
+    background-color: rgba(255, 255, 255, 0.1); /* Translucent background */
+    backdrop-filter: blur(10px); /* Glass effect */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Subtle border */
+    border-radius: 10px; /* Slightly rounded corners */
+    margin-top: 20px; /* Add some space from the top */
 }
 
 .nav-brand {
@@ -42,33 +135,473 @@ nav ul li {
 }
 
 nav ul li a {
-    color: black;
+    color: white;
     text-decoration: none;
     font-weight: bold;
 }
 
+@media (max-width: 768px) {
+    .nav-brand {
+        font-size: 1.2rem;
+    }
+    nav ul li {
+        margin-left: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-brand {
+        font-size: 1rem;
+    }
+    nav ul li a {
+        font-size: 0.9rem;
+    }
+}
+
 .hero {
     display: flex;
-    justify-content: center;
+    justify-content: space-around; /* Distribute content and image */
     align-items: center;
-    height: 60vh; /* Adjust as needed */
+    flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+    padding: 80px 50px; /* Add some padding */
     text-align: center;
-    background-color: white;
+    background-color: transparent;
+    color: white;
 }
 
-.hero h1 {
-    font-size: 5rem; /* Font size too big */
-    font-weight: bold; /* Bold */
-    color: black;
-    margin: 0;
+.hero-content {
+    width: 45%; /* Take up less than half width */
+    text-align: left; /* Align text left */
+    margin-bottom: 20px; /* Space below content on small screens */
+    z-index: 10;
 }
+
+.hero-content h2 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+    font-family: 'Adamina', serif;
+    line-height: 1.2;
+    transition: all 0.3s ease-in-out;
+}
+
+.hero-content h2:hover {
+    transform: scale(1.02);
+    text-shadow: 0 0 10px rgba(255,255,255,0.7);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #ccc;
+    transition: all 0.3s ease-in-out;
+}
+
+.hero-content p:hover {
+    transform: scale(1.01);
+    text-shadow: 0 0 5px rgba(255,255,255,0.5);
+}
+
+.hero img {
+    width: 45%; /* Take up less than half width */
+    height: auto;
+    object-fit: cover;
+    border-radius: 15px;
+    filter: grayscale(100%);
+    transition: filter 0.6s ease-in-out, transform 1s ease-out, opacity 1s ease-out;
+    transform: translateX(100%); /* Start off-screen to the right */
+    opacity: 0; /* Start invisible */
+}
+
+.hero img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.03) rotateZ(1deg); /* Slightly scale and rotate on hover */
+}
+
+@media (max-width: 1024px) {
+    .hero-content {
+        width: 100%; /* Full width on medium screens */
+        text-align: center;
+    }
+
+    .hero-content h2 {
+        font-size: 3rem;
+    }
+
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+
+    .hero img {
+        width: 80%; /* Larger image on medium screens */
+        margin-top: 40px; /* Space above image */
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 60px 20px;
+    }
+
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    .hero img {
+        width: 90%; /* Almost full width on tablets */
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 40px 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+
+    .hero-content p {
+        font-size: 0.9rem;
+    }
+
+    .hero img {
+        width: 100%; /* Full width on mobile */
+        margin-top: 20px;
+    }
+}
+
+.page-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: transparent;
+    color: white;
+}
+
+.page-2 h1 {
+    font-size: 4rem;
+    font-weight: bold;
+    color: white;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+@media (max-width: 768px) {
+    .page-2 h1 {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-2 h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Infinite Scroller */
+
+#scroller{
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    position: relative;
+    z-index: 10 ;
+}
+
+#scroller::-webkit-scrollbar {
+    display: none;
+}
+
+#scroller-in{
+    display: inline-block;
+    white-space: nowrap;
+    animation-name: scroll;
+    animation-duration: 40s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+#scroller h4{
+    display: inline-block;
+    font-size: 90px;
+    font-weight: 1000;
+    font-family: 'Poppins', sans-serif;
+    margin-right: 10px;
+    transition: all linear 0.2s;
+    color: transparent;
+    -webkit-text-stroke: 2px white;
+}
+
+@media (max-width: 768px) {
+    #scroller h4 {
+        font-size: 60px;
+    }
+}
+
+@media (max-width: 480px) {
+    #scroller h4 {
+        font-size: 40px;
+    }
+}
+
+ #scroller h4:hover{
+    color: white;
+ }
+
+/* Scroller Animation */
+
+@keyframes scroll {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-100%);
+    }
+}
+
+/* About Us Page */
+
+#about-us{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+    justify-content: space-around;
+    padding: 100px 50px;
+}
+
+@media (max-width: 768px) {
+    #about-us {
+        flex-direction: column;
+        padding: 50px 20px;
+    }
+    #about-us img {
+        width: 80%;
+        height: auto;
+        margin-bottom: 20px;
+    }
+    #about-us-in {
+        width: 90%;
+    }
+    #about-us-in h3 {
+        font-size: 28px;
+    }
+    #about-us-in p {
+        font-size: 16px;
+        line-height: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    #about-us {
+        padding: 30px 15px;
+    }
+    #about-us img {
+        width: 90%;
+    }
+    #about-us-in {
+        width: 100%;
+    }
+    #about-us-in h3 {
+        font-size: 24px;
+    }
+    #about-us-in p {
+        font-size: 14px;
+        line-height: 24px;
+    }
+}
+
+#about-us img{
+    height: 150px;
+    width: 150px;
+    border-radius: 14px;
+    object-fit: cover;
+    filter: grayscale(100%); /* Make images black and white */
+    position: relative;
+    transition: all 0.3s ease-in-out; /* Add transition for transform */
+}
+
+#about-us img:first-of-type:hover {
+    transform: rotateZ(-5deg); /* Tilt left */
+}
+
+#about-us img:last-of-type:hover {
+    transform: rotateZ(5deg); /* Tilt right */
+}
+
+#about-us img::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,1) 100%); /* Abstract gradient overlay */
+    mix-blend-mode: overlay;
+    pointer-events: none;
+    border-radius: 14px; /* Match image border-radius */
+}
+
+#about-us-in{
+    width: 50%;
+    text-align: center;
+}
+
+#about-us-in h3{
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 20px;
+    
+}
+
+#about-us-in p{
+    font-size: 20px;
+    line-height: 32px;
+}
+
+
+/* Tilted Cards */
+
+#cards-container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+    position: relative;
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+    #cards-container {
+        flex-direction: column;
+        height: auto; /* Adjust height for stacking */
+        padding: 50px 20px;
+        gap: 30px;
+    }
+    .card {
+        width: 80%; /* Make cards take more width on smaller screens */
+        height: 400px; /* Adjust height */
+    }
+    .overlay h4 {
+        font-size: 24px;
+    }
+    .overlay p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    #cards-container {
+        padding: 30px 15px;
+    }
+    .card {
+        width: 90%;
+        height: 350px;
+    }
+    .overlay h4 {
+        font-size: 20px;
+    }
+    .overlay p {
+        font-size: 14px;
+    }
+}
+
+.card{
+    height: 80%;
+    width: 24%;
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    transition: all ease 0.6s ;
+    position: relative; /* Needed for absolute positioning of overlay */
+}
+
+#card1 {
+    background-image: url('assets/g-1.jpeg');
+}
+
+#card2 {
+    background-image: url('assets/g-2.jpeg');
+}
+
+#card3 {
+    background-image: url('assets/g-3.jpeg');
+}
+
+.overlay{
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Whitish black with transparency */
+    padding: 30px; /* Adjusted padding to give more space */
+    opacity: 0;
+    transition: all ease 0.6s ;
+    display: flex; /* Use flexbox for text layout */
+    flex-direction: column;
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+    text-align: center; /* Ensure text is centered */
+    box-sizing: border-box; /* Include padding in element's total width/height */
+}
+
+.overlay h4{
+    color: white;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.3; /* Added line-height for better text wrapping */
+    max-width: 100%; /* Ensure it takes full width within padding */
+    word-wrap: break-word; /* Allow long words to break */
+}
+
+.overlay p{
+    color: white;
+    font-size: 18px;
+    font-weight: lighter;
+    line-height: 35px;
+    max-width: 90%; /* Limit width to prevent overflow */
+    word-wrap: break-word; /* Allow long words to break */
+}
+
+.card:hover .overlay{
+    opacity: 1;
+}
+
+.card:hover{
+    transform:  rotate3d(1,1,0,10deg);
+}
+
 
 footer {
-    background-color: black;
+    background-color: rgba(0, 0, 0, 0.1);
     color: white;
     text-align: center;
     padding: 1rem 0;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
+}
+
+footer p {
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    footer p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    footer p {
+        font-size: 0.8rem;
+    }
 }
